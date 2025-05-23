@@ -9,12 +9,14 @@ This document outlines security considerations and best practices for the GitHub
 The server uses `githubauthlib` for secure authentication with GitHub:
 
 1. **Token Storage**
+
    - Tokens are stored in the system keychain
    - No tokens are stored in environment variables or files
    - Tokens are encrypted at rest
    - Access to tokens requires system authentication
 
 2. **Token Management**
+
    - Tokens are automatically refreshed when needed
    - Expired tokens are handled gracefully
    - Token permissions are scoped to minimum required access
@@ -31,6 +33,7 @@ The server uses `githubauthlib` for secure authentication with GitHub:
 ### Rate Limiting
 
 1. **GitHub API Limits**
+
    - Respects GitHub's API rate limits
    - Implements exponential backoff for retries
    - Caches responses when appropriate
@@ -45,6 +48,7 @@ The server uses `githubauthlib` for secure authentication with GitHub:
 ### Input Validation
 
 1. **Parameter Validation**
+
    - All input parameters are validated
    - Uses JSON Schema for validation
    - Sanitizes user input
@@ -59,6 +63,7 @@ The server uses `githubauthlib` for secure authentication with GitHub:
 ### Response Security
 
 1. **Data Sanitization**
+
    - Sanitizes sensitive data in responses
    - Removes internal metadata
    - Filters sensitive fields
@@ -75,6 +80,7 @@ The server uses `githubauthlib` for secure authentication with GitHub:
 ### Transport Layer
 
 1. **HTTPS**
+
    - Always use HTTPS in production
    - Enforce TLS 1.2 or higher
    - Use strong cipher suites
@@ -89,6 +95,7 @@ The server uses `githubauthlib` for secure authentication with GitHub:
 ### Server Configuration
 
 1. **Server Hardening**
+
    - Regular security updates
    - Minimal required services
    - Secure default configuration
@@ -105,6 +112,7 @@ The server uses `githubauthlib` for secure authentication with GitHub:
 ### Development
 
 1. **Code Security**
+
    - Regular security audits
    - Dependency scanning
    - Code signing
@@ -119,6 +127,7 @@ The server uses `githubauthlib` for secure authentication with GitHub:
 ### Deployment
 
 1. **Environment Security**
+
    - Secure deployment process
    - Environment isolation
    - Secret management
@@ -153,12 +162,14 @@ The server uses `githubauthlib` for secure authentication with GitHub:
 ### Incident Response
 
 1. **Detection**
+
    - Monitor for suspicious activity
    - Log security events
    - Alert on security incidents
    - Regular security reviews
 
 2. **Response**
+
    - Incident response plan
    - Communication plan
    - Recovery procedures
@@ -175,12 +186,14 @@ The server uses `githubauthlib` for secure authentication with GitHub:
 ### Recommended Tools
 
 1. **Static Analysis**
+
    - SonarQube
    - Bandit
    - Safety
    - PySA
 
 2. **Dynamic Analysis**
+
    - OWASP ZAP
    - Burp Suite
    - Acunetix
@@ -197,11 +210,13 @@ The server uses `githubauthlib` for secure authentication with GitHub:
 If you discover a security vulnerability, please follow these steps:
 
 1. **Do Not Disclose**
+
    - Do not disclose the vulnerability publicly
    - Do not create a public issue
    - Do not discuss in public forums
 
 2. **Report Privately**
+
    - Email security@github.com
    - Include detailed description
    - Provide steps to reproduce
@@ -217,21 +232,21 @@ If you discover a security vulnerability, please follow these steps:
 
 ### Documentation
 
-* [GitHub Security](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure)
-* [OWASP Top 10](https://owasp.org/www-project-top-ten/)
-* [Python Security](https://docs.python.org/3/library/security.html)
-* [FastAPI Security](https://fastapi.tiangolo.com/advanced/security/)
+- [GitHub Security](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure)
+- [OWASP Top 10](https://owasp.org/www-project-top-ten/)
+- [Python Security](https://docs.python.org/3/library/security.html)
+- [FastAPI Security](https://fastapi.tiangolo.com/advanced/security/)
 
 ### Tools
 
-* [GitHub Security Lab](https://securitylab.github.com/)
-* [OWASP ZAP](https://www.zaproxy.org/)
-* [SonarQube](https://www.sonarqube.org/)
-* [Safety](https://pyup.io/safety/)
+- [GitHub Security Lab](https://securitylab.github.com/)
+- [OWASP ZAP](https://www.zaproxy.org/)
+- [SonarQube](https://www.sonarqube.org/)
+- [Safety](https://pyup.io/safety/)
 
 ## Related Documentation
 
-* [[Getting Started|Getting-Started]] - Installation and setup
-* [[API Reference|API-Reference]] - API documentation
-* [[Architecture|Architecture]] - System architecture
-* [[Contributing|Contributing]] - Contribution guidelines 
+- [[Getting Started|Getting-Started]] - Installation and setup
+- [[API Reference|API-Reference]] - API documentation
+- [[Architecture|Architecture]] - System architecture
+- [[Contributing|Contributing]] - Contribution guidelines

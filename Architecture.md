@@ -231,22 +231,26 @@ graph TB
 ## Key Components
 
 1. **FastAPI Server**
+
    - Handles HTTP requests
    - Manages tool registration
    - Processes tool calls
    - Streams SSE events
 
 2. **Tool Registry**
+
    - Maintains tool definitions
    - Validates tool calls
    - Routes to appropriate handlers
 
 3. **GitHub Client**
+
    - Manages GitHub API interactions
    - Handles authentication
    - Implements rate limiting
 
 4. **SSE Handler**
+
    - Manages server-sent events
    - Maintains client connections
    - Streams tool results
@@ -259,17 +263,20 @@ graph TB
 ## Design Decisions
 
 1. **FastAPI Framework**
+
    - Modern, high-performance
    - Built-in async support
    - Automatic OpenAPI documentation
    - Easy SSE implementation
 
 2. **System Keychain Integration**
+
    - Secure token storage
    - Cross-platform support
    - Integration with Git credentials
 
 3. **Tool-based Architecture**
+
    - Modular design
    - Easy to extend
    - Clear separation of concerns
@@ -284,12 +291,14 @@ graph TB
 ## Scalability Considerations
 
 1. **Horizontal Scaling**
+
    - Stateless design
    - Load balancer support
    - Shared caching
    - Distributed monitoring
 
 2. **Performance Optimization**
+
    - Response caching
    - Rate limiting
    - Connection pooling
@@ -330,6 +339,7 @@ graph LR
 ## Future Considerations
 
 1. **Planned Improvements**
+
    - Webhook support
    - Advanced caching
    - Custom tool definitions
@@ -343,7 +353,7 @@ graph LR
 
 ## Related Documentation
 
-* [[Getting Started|Getting-Started]] - Installation and setup
-* [[API Reference|API-Reference]] - API documentation
-* [[Security|Security]] - Security considerations
-* [[Contributing|Contributing]] - Development guidelines 
+- [[Getting Started|Getting-Started]] - Installation and setup
+- [[API Reference|API-Reference]] - API documentation
+- [[Security|Security]] - Security considerations
+- [[Contributing|Contributing]] - Development guidelines

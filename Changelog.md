@@ -8,6 +8,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [Unreleased]
 
 ### Added
+
 - Initial project setup
 - Basic server implementation
 - Repository management tools
@@ -24,12 +25,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - FAQ
 
 ### Changed
+
 - Switched from PAT to `githubauthlib` for authentication
 - Improved error handling
 - Enhanced documentation
 - Updated security practices
 
 ### Fixed
+
 - Authentication token handling
 - Rate limiting implementation
 - Error response formatting
@@ -38,6 +41,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [0.1.0] - 2024-03-20
 
 ### Added
+
 - Initial release
 - FastAPI-based server
 - Basic tool implementation
@@ -50,6 +54,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - CI/CD setup
 
 ### Features
+
 - Repository tools
   - List repositories
   - Get repository details
@@ -64,6 +69,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
   - List directory contents
 
 ### Security
+
 - System keychain integration
 - Token management
 - Rate limiting
@@ -71,6 +77,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 - Response sanitization
 
 ### Documentation
+
 - README
 - API documentation
 - Installation guide
@@ -80,18 +87,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Version History
 
 ### 0.1.0 (2024-03-20)
+
 - Initial release
 - Basic server implementation
 - Core tool set
 - Documentation
 
 ### 0.2.0 (Planned)
+
 - Enhanced error handling
 - Additional tools
 - Performance improvements
 - Extended documentation
 
 ### 0.3.0 (Planned)
+
 - Advanced features
 - UI improvements
 - Security enhancements
@@ -100,17 +110,20 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Release Process
 
 1. **Version Bumping**
+
    - Update version in `pyproject.toml`
    - Update version in documentation
    - Create version tag
 
 2. **Release Notes**
+
    - Update changelog
    - Document changes
    - List new features
    - Note breaking changes
 
 3. **Distribution**
+
    - Build package
    - Upload to PyPI
    - Update documentation
@@ -125,19 +138,23 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Breaking Changes
 
 ### 0.1.0 to 0.2.0
+
 - None planned
 
 ### 0.2.0 to 0.3.0
+
 - TBD based on feedback
 
 ## Deprecation Policy
 
 1. **Announcement**
+
    - Document deprecation
    - Provide migration guide
    - Set removal timeline
 
 2. **Timeline**
+
    - Announce in changelog
    - Mark as deprecated
    - Remove in next major version
@@ -150,18 +167,21 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Roadmap
 
 ### Short Term (0.2.0)
+
 - Enhanced error handling
 - Additional tools
 - Performance improvements
 - Extended documentation
 
 ### Medium Term (0.3.0)
+
 - Advanced features
 - UI improvements
 - Security enhancements
 - Community tools
 
 ### Long Term (1.0.0)
+
 - Production readiness
 - Enterprise features
 - Advanced security
@@ -170,11 +190,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## Contributing to Changelog
 
 1. **Format**
+
    - Follow Keep a Changelog
    - Use semantic versioning
    - Categorize changes
 
 2. **Categories**
+
    - Added
    - Changed
    - Deprecated
@@ -190,9 +212,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## Related Documentation
 
-* [[Getting Started|Getting-Started]] - Installation and setup
-* [[Features|Features]] - Available tools
-* [[API Reference|API-Reference]] - API documentation
-* [[Security|Security]] - Security considerations
-* [[Architecture|Architecture]] - System architecture
-* [[Contributing|Contributing]] - Contribution guidelines 
+- [[Getting Started|Getting-Started]] - Installation and setup
+- [[Features|Features]] - Available tools
+- [[API Reference|API-Reference]] - API documentation
+- [[Security|Security]] - Security considerations
+- [[Architecture|Architecture]] - System architecture
+- [[Contributing|Contributing]] - Contribution guidelines

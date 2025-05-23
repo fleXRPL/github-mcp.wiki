@@ -5,6 +5,7 @@ This document provides detailed information about the GitHub MCP Server API endp
 ## Base URL
 
 All API endpoints are relative to the base URL:
+
 ```
 http://localhost:8000
 ```
@@ -20,6 +21,7 @@ The server uses `githubauthlib` for authentication, which retrieves GitHub token
 Returns server information and available tools.
 
 **Response:**
+
 ```json
 {
   "name": "github-mcp",
@@ -44,6 +46,7 @@ Returns server information and available tools.
 Executes a tool call.
 
 **Request Body:**
+
 ```json
 {
   "name": "tool_name",
@@ -54,6 +57,7 @@ Executes a tool call.
 ```
 
 **Response:**
+
 ```json
 {
   "content": [
@@ -70,6 +74,7 @@ Executes a tool call.
 Server-Sent Events endpoint for streaming responses.
 
 **Response:**
+
 ```
 event: ping
 data: ""
@@ -97,6 +102,7 @@ data: "Error message"
 Lists GitHub repositories accessible to the authenticated user.
 
 **Parameters:**
+
 ```json
 {
   "type": "object",
@@ -116,6 +122,7 @@ Lists GitHub repositories accessible to the authenticated user.
 ```
 
 **Response:**
+
 ```json
 {
   "content": [
@@ -132,6 +139,7 @@ Lists GitHub repositories accessible to the authenticated user.
 Gets information about a specific repository.
 
 **Parameters:**
+
 ```json
 {
   "type": "object",
@@ -150,6 +158,7 @@ Gets information about a specific repository.
 ```
 
 **Response:**
+
 ```json
 {
   "content": [
@@ -168,6 +177,7 @@ Gets information about a specific repository.
 Lists issues in a repository.
 
 **Parameters:**
+
 ```json
 {
   "type": "object",
@@ -198,6 +208,7 @@ Lists issues in a repository.
 ```
 
 **Response:**
+
 ```json
 {
   "content": [
@@ -214,6 +225,7 @@ Lists issues in a repository.
 Creates a new issue in a repository.
 
 **Parameters:**
+
 ```json
 {
   "type": "object",
@@ -254,6 +266,7 @@ Creates a new issue in a repository.
 ```
 
 **Response:**
+
 ```json
 {
   "content": [
@@ -272,6 +285,7 @@ Creates a new issue in a repository.
 Lists pull requests in a repository.
 
 **Parameters:**
+
 ```json
 {
   "type": "object",
@@ -300,6 +314,7 @@ Lists pull requests in a repository.
 ```
 
 **Response:**
+
 ```json
 {
   "content": [
@@ -316,6 +331,7 @@ Lists pull requests in a repository.
 Creates a new pull request.
 
 **Parameters:**
+
 ```json
 {
   "type": "object",
@@ -356,6 +372,7 @@ Creates a new pull request.
 ```
 
 **Response:**
+
 ```json
 {
   "content": [
@@ -374,6 +391,7 @@ Creates a new pull request.
 Gets the content of a file in a repository.
 
 **Parameters:**
+
 ```json
 {
   "type": "object",
@@ -400,6 +418,7 @@ Gets the content of a file in a repository.
 ```
 
 **Response:**
+
 ```json
 {
   "content": [
@@ -416,6 +435,7 @@ Gets the content of a file in a repository.
 Lists contents of a directory in a repository.
 
 **Parameters:**
+
 ```json
 {
   "type": "object",
@@ -443,6 +463,7 @@ Lists contents of a directory in a repository.
 ```
 
 **Response:**
+
 ```json
 {
   "content": [
@@ -466,12 +487,12 @@ Lists contents of a directory in a repository.
 
 ### Common Error Codes
 
-* `400 Bad Request` - Invalid parameters
-* `401 Unauthorized` - Authentication failed
-* `403 Forbidden` - Insufficient permissions
-* `404 Not Found` - Resource not found
-* `429 Too Many Requests` - Rate limit exceeded
-* `500 Internal Server Error` - Server error
+- `400 Bad Request` - Invalid parameters
+- `401 Unauthorized` - Authentication failed
+- `403 Forbidden` - Insufficient permissions
+- `404 Not Found` - Resource not found
+- `429 Too Many Requests` - Rate limit exceeded
+- `500 Internal Server Error` - Server error
 
 ## Rate Limiting
 
@@ -486,11 +507,13 @@ X-RateLimit-Reset: 1620000000
 ## Best Practices
 
 1. **Error Handling**
+
    - Always check for error responses
    - Handle rate limiting appropriately
    - Implement retry logic for transient failures
 
 2. **Performance**
+
    - Use appropriate tool parameters
    - Cache responses when possible
    - Monitor rate limit usage
@@ -524,28 +547,28 @@ async def call_tool(tool_name: str, parameters: dict) -> dict:
 
 ```javascript
 async function callTool(toolName, parameters) {
-    const response = await fetch('http://localhost:8000/tool', {
-        method: 'POST',
-        headers: {
-            'Content-Type': 'application/json',
-        },
-        body: JSON.stringify({
-            name: toolName,
-            parameters: parameters,
-        }),
-    });
-    
-    if (!response.ok) {
-        throw new Error(`HTTP error! status: ${response.status}`);
-    }
-    
-    return await response.json();
+  const response = await fetch("http://localhost:8000/tool", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json",
+    },
+    body: JSON.stringify({
+      name: toolName,
+      parameters: parameters,
+    }),
+  });
+
+  if (!response.ok) {
+    throw new Error(`HTTP error! status: ${response.status}`);
+  }
+
+  return await response.json();
 }
 ```
 
 ## Related Documentation
 
-* [[Getting Started|Getting-Started]] - Installation and setup
-* [[Features|Features]] - Available tools
-* [[Security|Security]] - Security considerations
-* [[Architecture|Architecture]] - System architecture 
+- [[Getting Started|Getting-Started]] - Installation and setup
+- [[Features|Features]] - Available tools
+- [[Security|Security]] - Security considerations
+- [[Architecture|Architecture]] - System architecture

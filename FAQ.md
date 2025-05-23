@@ -13,6 +13,7 @@ Model Context Protocol (MCP) is a protocol that defines how AI assistants can in
 ### Why use the GitHub MCP Server?
 
 The GitHub MCP Server offers several benefits:
+
 - Standardized interface for GitHub operations
 - Secure authentication using system keychain
 - Real-time updates via Server-Sent Events
@@ -24,11 +25,13 @@ The GitHub MCP Server offers several benefits:
 ### How do I install the server?
 
 You can install the server using pip:
+
 ```bash
 pip install github-mcp
 ```
 
 Or from source:
+
 ```bash
 git clone https://github.com/yourusername/github-mcp.git
 cd github-mcp
@@ -55,6 +58,7 @@ No, a GitHub account is required as the server interacts with GitHub's API to pe
 ### How do I start the server?
 
 Run the following command:
+
 ```bash
 python -m github_mcp.server
 ```
@@ -71,6 +75,7 @@ The server will start on `http://localhost:8000` by default.
 ### What tools are available?
 
 The server provides tools for:
+
 - Repository management
 - Issue management
 - Pull request management
@@ -87,11 +92,14 @@ The server automatically respects GitHub's API rate limits and provides rate lim
 ### The server won't start
 
 Common issues and solutions:
+
 1. **Port already in use**
+
    - Check if another process is using port 8000
    - Use a different port with `--port` option
 
 2. **Authentication failed**
+
    - Ensure GitHub credentials are in system keychain
    - Check GitHub account status
    - Verify network connectivity
@@ -103,12 +111,15 @@ Common issues and solutions:
 ### Tool calls are failing
 
 Common causes:
+
 1. **Invalid parameters**
+
    - Check parameter requirements
    - Verify parameter types
    - Review error messages
 
 2. **Permission issues**
+
    - Verify repository access
    - Check token permissions
    - Review GitHub account settings
@@ -121,12 +132,15 @@ Common causes:
 ### Authentication issues
 
 If you're having authentication problems:
+
 1. **Token not found**
+
    - Ensure GitHub credentials are in keychain
    - Try re-authenticating with GitHub
    - Check keychain access permissions
 
 2. **Token expired**
+
    - Tokens are automatically refreshed
    - Check GitHub account status
    - Verify network connectivity
@@ -161,6 +175,7 @@ pytest
 ```
 
 For specific test files:
+
 ```bash
 pytest tests/test_file.py
 ```
@@ -168,11 +183,13 @@ pytest tests/test_file.py
 ### How do I debug the server?
 
 1. Enable debug logging:
+
 ```bash
 python -m github_mcp.server --log-level debug
 ```
 
 2. Use the debug endpoint:
+
 ```
 GET /debug
 ```
@@ -184,6 +201,7 @@ GET /debug
 ### Is it safe to use?
 
 Yes, the server implements several security measures:
+
 - Secure token storage in system keychain
 - Input validation
 - Rate limiting
@@ -195,6 +213,7 @@ See [[Security|Security]] for detailed information.
 ### How are tokens handled?
 
 Tokens are:
+
 - Stored in system keychain
 - Encrypted at rest
 - Never exposed in logs
@@ -204,6 +223,7 @@ Tokens are:
 ### What about rate limiting?
 
 The server:
+
 - Respects GitHub's rate limits
 - Implements exponential backoff
 - Provides rate limit information
@@ -214,6 +234,7 @@ The server:
 ### How many requests can it handle?
 
 The server's capacity depends on:
+
 - GitHub API rate limits
 - Server hardware
 - Network conditions
@@ -224,11 +245,13 @@ Monitor rate limit headers and implement appropriate caching.
 ### How do I optimize performance?
 
 1. **Caching**
+
    - Implement response caching
    - Use appropriate cache headers
    - Cache frequently accessed data
 
 2. **Request Optimization**
+
    - Batch requests when possible
    - Use appropriate parameters
    - Implement pagination
@@ -268,9 +291,9 @@ Monitor rate limit headers and implement appropriate caching.
 
 ## Related Documentation
 
-* [[Getting Started|Getting-Started]] - Installation and setup
-* [[Features|Features]] - Available tools
-* [[API Reference|API-Reference]] - API documentation
-* [[Security|Security]] - Security considerations
-* [[Architecture|Architecture]] - System architecture
-* [[Contributing|Contributing]] - Contribution guidelines 
+- [[Getting Started|Getting-Started]] - Installation and setup
+- [[Features|Features]] - Available tools
+- [[API Reference|API-Reference]] - API documentation
+- [[Security|Security]] - Security considerations
+- [[Architecture|Architecture]] - System architecture
+- [[Contributing|Contributing]] - Contribution guidelines
