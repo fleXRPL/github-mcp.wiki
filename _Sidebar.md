@@ -21,5 +21,6 @@
 - [[Security|Security]]
   - [[Authentication|Security-Authentication]]
   - [[Best Practices|Security-Best-Practices]]
+- [[Architecture|Architecture]]
 - [[FAQ|FAQ]]
 - [[Changelog|Changelog]]
