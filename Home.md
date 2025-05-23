@@ -1,6 +1,6 @@
 # GitHub MCP Server
 
-![GitHub MCP Server](../img/GitHub_MCP_Server.png)
+![GitHub MCP Server](https://raw.githubusercontent.com/garotm/github-mcp/refs/heads/main/img/GitHub_MCP_Server.png)
 
 ## Overview
 
